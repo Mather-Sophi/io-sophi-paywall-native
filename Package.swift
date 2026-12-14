@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PaywallBinary",
-            url: "https://github.com/Mather-Sophi/io-sophi-paywall-native/releases/download/v2.1.8/Paywall.xcframework.zip",
-            checksum: "69d0ac33d0da2171fe550a84476dc20502591e913c39c3ad0e3a62d6ff8b7a9c"
+            url: "https://github.com/Mather-Sophi/io-sophi-paywall-native/releases/download/v2.2.0/Paywall.xcframework.zip",
+            checksum: "e088104b5236d1ed472f65485b471cfdc191efb3236f9ed5650beca51dcb8328"
         ),
         .target(
             name: "PaywallKit",
